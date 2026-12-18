@@ -10,6 +10,7 @@
 :root{
   --bg:#12141a;--card:#1c1f28;--card2:#252936;--line:#2e3240;
   --tx:#e8eaf0;--tx2:#8b90a0;--acc:#ff8a3d;--danger:#e5484d;--up:#3fb950;--down:#e5484d;
+  color-scheme:dark;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.5}
@@ -22,19 +23,17 @@ input:focus,select:focus,textarea:focus{border-color:var(--acc)}
 .top .acts{display:flex;gap:8px}
 .top button{color:var(--tx2);padding:6px 8px;font-size:14px}
 .top .save{color:var(--acc);font-weight:600}
-.search input{padding:10px 14px;border-radius:10px}
+  .search input{padding:10px 14px;border-radius:10px}
 .tabs{display:flex;gap:8px;margin:10px 0;flex-wrap:wrap}
 .tab{padding:6px 14px;border-radius:20px;background:var(--card);color:var(--tx2);font-size:13px}
 .tab.on{background:var(--acc);color:#fff}
 .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin-bottom:10px}
 .filters select,.filters input{padding:7px 8px;font-size:13px}
 .clear{background:var(--card);border-radius:8px;color:var(--tx2);padding:7px;font-size:13px}
-
 .stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 14px}
 .stat{background:var(--card);border-radius:12px;padding:10px 12px}
 .stat-num{font-size:18px;font-weight:700;color:var(--tx)}
 .stat-label{font-size:11px;color:var(--tx2);margin-top:2px}
-
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .card{background:var(--card);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .15s;display:flex;flex-direction:column}
 .card:active{transform:scale(.97)}
@@ -45,7 +44,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--acc)}
 .info{padding:8px 10px;flex:1;display:flex;flex-direction:column}
 .model{font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sub{color:var(--tx2);font-size:11px;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tags-mini{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
+  .tags-mini{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
 .tag-mini{padding:1px 6px;border-radius:8px;background:var(--card2);color:var(--tx2);font-size:10px}
 .price-row-mini{display:flex;align-items:center;justify-content:space-between;margin-top:6px}
 .price{color:var(--acc);font-size:13px;font-weight:600}
@@ -54,7 +53,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--acc)}
 .trend-mini.up{color:var(--down)}
 .empty{grid-column:1/-1;text-align:center;color:var(--tx2);padding:60px 0;line-height:2}
 .fab{position:fixed;right:20px;bottom:24px;width:56px;height:56px;border-radius:50%;background:var(--acc);color:#fff;font-size:28px;box-shadow:0 4px 16px rgba(255,138,61,.4);display:flex;align-items:center;justify-content:center}
-
 .carousel-wrap{position:relative;margin:0 -12px;padding:0 12px}
 .carousel{display:flex;overflow-x:auto;gap:8px;scroll-snap-type:x mandatory;padding-bottom:4px;scrollbar-width:none}
 .carousel::-webkit-scrollbar{display:none}
@@ -67,8 +65,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--acc)}
 .detail h2{margin:0;font-size:18px}
 .star{font-size:22px;color:var(--line)}
 .star.on{color:var(--acc)}
-
-.price-box{background:var(--card);border-radius:12px;padding:12px;margin:12px 0}
+  .price-box{background:var(--card);border-radius:12px;padding:12px;margin:12px 0}
 .price-top{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:8px}
 .price-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .p-label{font-size:11px;color:var(--tx2)}
@@ -76,24 +73,32 @@ input:focus,select:focus,textarea:focus{border-color:var(--acc)}
 .p-val.acc{color:var(--acc)}
 .trend{font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px;display:inline-block}
 .trend.down{background:rgba(63,185,80,.15);color:var(--up)}
-..trend.up{background:rgba(229,72,77,.15);color:var(--down)}
+.trend.up{background:rgba(229,72,77,.15);color:var(--down)}
 .trend.flat{background:var(--card2);color:var(--tx2)}
 #priceChart{width:100%;height:140px;display:block;margin-top:8px}
 .btn-sm{display:block;width:100%;margin-top:8px;padding:8px;border-radius:8px;background:var(--card2);color:var(--tx2);font-size:12px}
-
+.days-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.day-card{background:var(--card);border-radius:10px;padding:10px 6px;text-align:center}
+.day-num{font-size:17px;font-weight:700;color:var(--acc)}
+.day-unit{font-size:11px;font-weight:400;margin-left:2px}
+.day-label{font-size:11px;color:var(--tx2);margin-top:2px}
 .kv{width:100%;border-collapse:collapse;margin-top:8px}
 .kv th{text-align:left;color:var(--tx2);font-weight:400;padding:8px 0;width:90px;vertical-align:top;font-size:13px}
 .kv td{padding:8px 0;font-size:13px;word-break:break-word}
 .section-title{color:var(--tx2);font-size:12px;margin:16px 0 4px;letter-spacing:1px}
-.danger{width:100%;margin-top:24px;padding:12px;border-radius:10px;background:rgba(229,72,77,.15);color:var(--danger)}
-  .form{padding:8px 0}
+  .danger{width:100%;margin-top:24px;padding:12px;border-radius:10px;background:rgba(229,72,77,.15);color:var(--danger)}
+.form{padding:8px 0}
 .seg{display:flex;background:var(--card);border-radius:10px;padding:4px;margin-bottom:14px}
 .seg-btn{flex:1;padding:8px;border-radius:8px;color:var(--tx2);font-size:13px}
 .seg-btn.on{background:var(--acc);color:#fff}
 .seg-btn:disabled{opacity:.6}
+@keyframes formFade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.form-panel{animation:formFade .22s ease}
 .field{margin-bottom:12px}
 .field label{display:block;color:var(--tx2);font-size:12px;margin-bottom:4px}
 .field.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.check-row{display:flex;align-items:center;gap:8px;padding:6px 0 12px;color:var(--tx);font-size:13px}
+.check-row input{width:18px;height:18px;accent-color:var(--acc);flex:none}
 .photos{margin:14px 0}
 .ph-add{display:inline-block;padding:8px 14px;background:var(--card);border-radius:8px;color:var(--tx2);font-size:13px;cursor:pointer}
 .ph-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:8px;margin-top:8px}
@@ -103,7 +108,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--acc)}
 .tagpick{display:flex;gap:6px;flex-wrap:wrap}
 .tg{padding:5px 12px;border-radius:16px;background:var(--card2);color:var(--tx2);font-size:12px}
 .tg.on{background:var(--acc);color:#fff}
-  .settings{padding:12px 0;display:flex;flex-direction:column;gap:10px}
+.settings{padding:12px 0;display:flex;flex-direction:column;gap:10px}
 .big{padding:14px;background:var(--card);border-radius:10px;text-align:left;font-size:14px}
 .hint{color:var(--tx2);font-size:12px;margin-top:8px;line-height:1.6}
 </style>
@@ -111,31 +116,41 @@ input:focus,select:focus,textarea:focus{border-color:var(--acc)}
 <body>
 <div id="app"></div>
 <script>
-const DB='gear-db', ST='items';
+  const DB='gear-db', ST='items';
 let db, items=[];
-const state={view:'list',filter:{kind:'all',brand:'',mount:'',sensor:'',range:'',priceMin:'',priceMax:'',fav:false},q:'',editId:null,detailId:null,formKind:'camera',_photos:[]};
-
+const state={view:'list',filter:{kind:'all',brand:'',mount:'',sensor:'',range:'',priceMin:'',priceMax:'',fav:false,mine:false},q:'',editId:null,detailId:null,formKind:'camera',_photos:[],_draft:{camera:null,lens:null}};
 function openDB(){return new Promise((res,rej)=>{const r=indexedDB.open(DB,1);r.onupgradeneeded=e=>e.target.result.createObjectStore(ST,{keyPath:'id'});r.onsuccess=e=>{db=e.target.result;res()};r.onerror=rej})}
 const tx=(m='readonly')=>db.transaction(ST,m).objectStore(ST);
 const loadAll=()=>new Promise(res=>{const r=tx().getAll();r.onsuccess=()=>res(r.result||[])});
 const saveItem=i=>new Promise(res=>{const r=tx('readwrite').put(i);r.onsuccess=()=>res()});
 const delItem=id=>new Promise(res=>{const r=tx('readwrite').delete(id);r.onsuccess=()=>res()});
-  const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmtPrice=n=>{if(n===''||n==null||isNaN(n))return '—';n=+n;return n>=10000?'¥'+(n/10000).toFixed(1)+'万':'¥'+n.toLocaleString()};
 const fmtShort=n=>{if(!n)return '0';return n>=10000?(n/10000).toFixed(1)+'万':n.toLocaleString()};
 const dateStr=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
-
 const CAMERA_TYPES=['微单','单反','胶片机','卡片机','中画幅'];
 const SENSORS=['全画幅','APS-C','M43','中画幅','1英寸'];
 const MOUNTS=['索尼E','佳能RF','尼康Z','富士X','L卡口','M43','其他'];
 const RANGES=[{n:'超广角',a:0,b:24},{n:'广角',a:24,b:35},{n:'标准',a:35,b:70},{n:'中长焦',a:70,b:135},{n:'长焦',a:135,b:300},{n:'超长焦',a:300,b:9999}];
 const TAGS=['常用','想买','已收藏','待出','胶片','数码'];
-  function filtered(){
+  function daysInfo(date){
+  if(!date)return null;
+  const t=new Date(date+'T00:00:00'); if(isNaN(t))return null;
+  const now=new Date(); now.setHours(0,0,0,0);
+  const diff=Math.round((now-t)/86400000);
+  return {num:diff>=0?diff+1:Math.abs(diff), past:diff>=0};
+}
+function dayCardHTML(date,pastLabel,futureLabel){
+  const info=daysInfo(date); if(!info)return '';
+  return `<div class="day-card"><div class="day-num">${info.num}<span class="day-unit">天</span></div><div class="day-label">${info.past?pastLabel:futureLabel}</div></div>`;
+}
+function filtered(){
   const f=state.filter, q=state.q.trim().toLowerCase();
   return items.filter(i=>{
     if(f.kind!=='all'&&i.kind!==f.kind)return false;
+    if(f.mine&&(i.ownership||'mine')!=='mine')return false;
     if(f.brand&&i.brand!==f.brand)return false;
     if(f.mount&&i.mount!==f.mount)return false;
     if(f.sensor&&i.sensor!==f.sensor)return false;
@@ -147,8 +162,7 @@ const TAGS=['常用','想买','已收藏','待出','胶片','数码'];
     return true;
   });
 }
-const brands=()=>[...new Set(items.map(i=>i.brand).filter(Boolean))].sort();
-
+  const brands=()=>[...new Set(items.map(i=>i.brand).filter(Boolean))].sort();
 function trendOf(i){
   const h=(i.priceHistory||[]).slice().sort((a,b)=>a.date.localeCompare(b.date));
   if(h.length<2)return null;
@@ -157,17 +171,19 @@ function trendOf(i){
   const diff=last-prev, pct=diff/prev*100;
   return {diff,pct,dir:diff<0?'down':diff>0?'up':'flat'};
 }
-  function render(){
+function listStats(list){
+  const mine=list.filter(i=>(i.ownership||'mine')==='mine').length;
+  const total=list.filter(i=>i.countInTotal!==false).reduce((s,i)=>s+(+i.priceOwn||0),0);
+  return {mine,total};
+}
+function render(){
   if(state.view==='list')renderList();
   else if(state.view==='detail')renderDetail();
   else if(state.view==='form')renderForm();
   else if(state.view==='settings')renderSettings();
-}
-
-function renderList(){
-  const list=filtered();
-  const total=list.reduce((s,i)=>s+(+i.priceOwn||0),0);
-  const favCount=list.filter(i=>i.favorite).length;
+  }
+  function renderList(){
+  const list=filtered(), st=listStats(list);
   $('#app').innerHTML=`
   <header class="top">
     <div class="brand">📷 器材库</div>
@@ -176,6 +192,7 @@ function renderList(){
   <div class="search"><input id="q" placeholder="搜索品牌 / 型号 / 标签..." value="${esc(state.q)}"></div>
   <div class="tabs">
     ${[['all','全部'],['camera','相机'],['lens','镜头']].map(([k,l])=>`<button class="tab ${state.filter.kind===k?'on':''}" data-kind="${k}">${l}</button>`).join('')}
+    <button class="tab ${state.filter.mine?'on':''}" data-mine="1">我的设备</button>
     <button class="tab ${state.filter.fav?'on':''}" data-fav="1">★ 收藏</button>
   </div>
   <div class="filters">
@@ -189,25 +206,22 @@ function renderList(){
   </div>
   <div class="stats-row" id="statsRow">
     <div class="stat"><div class="stat-num" id="statCount">${list.length}</div><div class="stat-label">件器材</div></div>
-    <div class="stat"><div class="stat-num" id="statTotal">${fmtShort(total)}</div><div class="stat-label">总入手价</div></div>
-    <div class="stat"><div class="stat-num" id="statFav">${favCount}</div><div class="stat-label">收藏</div></div>
+    <div class="stat"><div class="stat-num" id="statMine">${st.mine}</div><div class="stat-label">我的设备</div></div>
+    <div class="stat"><div class="stat-num" id="statTotal">${fmtShort(st.total)}</div><div class="stat-label">总入手价</div></div>
   </div>
   <div class="grid" id="grid">${list.map(cardHTML).join('')||'<div class="empty">还没有记录<br>点右下角 + 添加第一件器材</div>'}</div>
   <button class="fab" data-act="add">+</button>`;
     }
   function updateList(){
-  const list=filtered();
-  const total=list.reduce((s,i)=>s+(+i.priceOwn||0),0);
-  const favCount=list.filter(i=>i.favorite).length;
+  const list=filtered(), st=listStats(list);
   const g=$('#grid'); if(!g)return;
   g.innerHTML=list.map(cardHTML).join('')||'<div class="empty">还没有记录<br>点右下角 + 添加第一件器材</div>';
   if($('#statCount')){
     $('#statCount').textContent=list.length;
-    $('#statTotal').textContent=fmtShort(total);
-    $('#statFav').textContent=favCount;
+    $('#statMine').textContent=st.mine;
+    $('#statTotal').textContent=fmtShort(st.total);
   }
 }
-
 function cardHTML(i){
   const cover=i.photos&&i.photos[0]?`<img src="${i.photos[0]}">`:'<div class="noimg">📷</div>';
   let sub='';
@@ -215,30 +229,48 @@ function cardHTML(i){
   else sub=[i.min?(i.min===i.max?i.min+'mm':i.min+'-'+i.max+'mm'):'',i.aperture?'f/'+i.aperture:''].filter(Boolean).join(' · ');
   const tr=trendOf(i);
   const trendMini=tr&&tr.dir!=='flat'?`<span class="trend-mini ${tr.dir}">${tr.dir==='down'?'↓':'↑'}${Math.abs(tr.pct).toFixed(1)}%</span>`:'';
+  const own=i.ownership||'mine';
+  let miniTags='';
+  if(own==='want')miniTags+='<span class="tag-mini" style="color:var(--acc)">想买</span>';
+  else if(own==='like')miniTags+='<span class="tag-mini">喜欢</span>';
+  if(i.countInTotal===false)miniTags+='<span class="tag-mini">不计价</span>';
+  const ui=daysInfo(i.useDate), li=daysInfo(i.likeDate), wi=daysInfo(i.wantDate);
+  if(ui)miniTags+=`<span class="tag-mini" style="color:var(--up)">已用${ui.num}天</span>`;
+  else if(li)miniTags+=`<span class="tag-mini" style="color:var(--acc)">喜欢${li.num}天</span>`;
+  else if(wi)miniTags+=`<span class="tag-mini" style="color:var(--acc)">想买${wi.num}天</span>`;
   const tags=(i.tags||[]).slice(0,2).map(t=>`<span class="tag-mini">${esc(t)}</span>`).join('');
+  const allTags=miniTags+tags;
   return `<div class="card" data-act="open" data-id="${i.id}">
     <div class="cover">${cover}${i.favorite?'<span class="fav">★</span>':''}</div>
     <div class="info">
       <div class="model">${esc(i.model||'未命名')}</div>
       <div class="sub">${esc([i.brand,sub].filter(Boolean).join(' · '))}</div>
-      ${tags?`<div class="tags-mini">${tags}</div>`:''}
+      ${allTags?`<div class="tags-mini">${allTags}</div>`:''}
       <div class="price-row-mini"><span class="price">${fmtPrice(i.priceOwn||i.priceRef)}</span>${trendMini}</div>
     </div>
   </div>`;
 }
   function renderDetail(){
   const i=items.find(x=>x.id===state.detailId); if(!i){state.view='list';return render()}
-  const tr=trendOf(i);
-  let trendHTML='';
+  const tr=trendOf(i); let trendHTML='';
   if(tr){
     if(tr.dir==='flat')trendHTML='<span class="trend flat">价格持平</span>';
     else if(tr.dir==='down')trendHTML=`<span class="trend down">↓ ${Math.abs(tr.pct).toFixed(1)}%</span>`;
     else trendHTML=`<span class="trend up">↑ ${tr.pct.toFixed(1)}%</span>`;
   }
+  const dayCards=[
+    dayCardHTML(i.wantDate,'已想买','还有'),
+    dayCardHTML(i.likeDate,'已喜欢','还有'),
+    dayCardHTML(i.useDate,'已使用','还有')
+  ].filter(Boolean).join('');
   const rows=[]; const add=(k,v)=>{if(v!==''&&v!=null&&v!==undefined)rows.push([k,v])};
   if(i.kind==='camera'){add('类型',i.type);add('画幅',i.sensor);add('卡口',i.mount);add('像素',i.mp?i.mp+'万':'')}
   else{add('类型',i.lensType==='zoom'?'变焦':'定焦');add('卡口',i.mount);add('焦段',i.min?(i.min===i.max?i.min+'mm':i.min+'-'+i.max+'mm'):'');add('最大光圈',i.aperture?'f/'+i.aperture:'')}
-  add('品牌',i.brand);add('发布年份',i.year);add('标签',(i.tags||[]).join('、'));add('备注',i.note);
+  add('品牌',i.brand);
+  add('归属',{mine:'我的设备',want:'想买',like:'单纯喜欢',other:'其他'}[i.ownership||'mine']);
+  add('发布年份',i.year);add('想买日期',i.wantDate);add('喜欢日期',i.likeDate);add('开始使用',i.useDate);
+  add('计入总价',i.countInTotal===false?'否':'是');
+  add('标签',(i.tags||[]).join('、'));add('备注',i.note);
   const dots=(i.photos||[]).length>1?`<div class="dots">${i.photos.map((_,idx)=>`<span class="dot ${idx===0?'on':''}" data-dot="${idx}"></span>`).join('')}</div>`:'';
       $('#app').innerHTML=`
   <header class="top"><button data-act="back">←</button><div class="brand">${esc(i.model||'详情')}</div><div class="acts"><button data-act="edit">编辑</button></div></header>
@@ -256,50 +288,79 @@ function cardHTML(i){
       <canvas id="priceChart"></canvas>
       <button class="btn-sm" data-act="addPrice">+ 记录当前市场价</button>
     </div>
+    ${dayCards?`<div class="days-row">${dayCards}</div>`:''}
     <div class="section-title">参数</div>
     <table class="kv">${rows.map(([k,v])=>`<tr><th>${k}</th><td>${esc(v)}</td></tr>`).join('')}</table>
     <button class="danger" data-act="del">删除</button>
   </div>`;
-  requestAnimationFrame(()=>{
-    const c=$('#priceChart');
-    if(c)drawPriceChart(c,i.priceHistory||[]);
+  requestAnimationFrame(()=>{ const c=$('#priceChart'); if(c)drawPriceChart(c,i.priceHistory||[]); });
+}
+  function collectDraft(){
+  const kind=state.formKind||'camera';
+  const d=state._draft[kind]||{};
+  document.querySelectorAll('[data-field]').forEach(el=>{
+    let v=el.value.trim();
+    if(el.type==='number'&&v!=='')v=+v;
+    d[el.dataset.field]=v;
   });
-  }
-  function renderForm(){
+  const cb=document.querySelector('#countInTotal');
+  if(cb)d.countInTotal=cb.checked;
+  d.tags=[...document.querySelectorAll('.tg.on')].map(b=>b.dataset.tag);
+  d.photos=[...state._photos];
+  state._draft[kind]=d;
+}
+function renderForm(){
   const e=state.editId?items.find(x=>x.id===state.editId):null;
   const kind=e?e.kind:(state.formKind||'camera');
-  const d=e||{};
+  const draft=!e?state._draft[kind]:null;
+  const d=Object.assign({type:'微单',sensor:'全画幅',mount:'索尼E',lensType:'prime',ownership:'mine',countInTotal:true,tags:[]}, e||draft||{});
   state._photos=[...(d.photos||[])];
   $('#app').innerHTML=`
   <header class="top"><button data-act="back">←</button><div class="brand">${e?'编辑':'新增'}</div><div class="acts"><button class="save" data-act="save">保存</button></div></header>
   <div class="form">
     <div class="seg">${[['camera','相机'],['lens','镜头']].map(([k,l])=>`<button class="seg-btn ${kind===k?'on':''}" data-formkind="${k}" ${e?'disabled':''}>${l}</button>`).join('')}</div>
+    <div class="form-panel">
     ${kind==='camera'?`
       <div class="field"><label>类型</label><select data-field="type">${CAMERA_TYPES.map(t=>`<option ${d.type===t?'selected':''}>${t}</option>`).join('')}</select></div>
-      <div class="field"><label>品牌 *</label><input data-field="brand" value="${esc(d.brand||'')}"></div>
-      <div class="field"><label>型号 *</label><input data-field="model" value="${esc(d.model||'')}"></div>
-      <div class="field"><label>画幅 *</label><select data-field="sensor">${SENSORS.map(t=>`<option ${d.sensor===t?'selected':''}>${t}</option>`).join('')}</select></div>
-      <div class="field"><label>卡口 *</label><select data-field="mount">${MOUNTS.map(t=>`<option ${d.mount===t?'selected':''}>${t}</option>`).join('')}</select></div>
-      <div class="field row2"><div><label>像素(万) *</label><input type="number" data-field="mp" value="${esc(d.mp||'')}"></div><div><label>发布年份</label><input type="number" data-field="year" value="${esc(d.year||'')}"></div></div>
-      <div class="field row2"><div><label>参考价 *</label><input type="number" data-field="priceRef" value="${esc(d.priceRef||'')}"></div><div><label>入手价 *</label><input type="number" data-field="priceOwn" value="${esc(d.priceOwn||'')}"></div></div>
-    `:`
-          <div class="field"><label>类型</label><select data-field="lensType"><option value="prime" ${d.lensType==='prime'?'selected':''}>定焦</option><option value="zoom" ${d.lensType==='zoom'?'selected':''}>变焦</option></select></div>
-      <div class="field"><label>品牌 *</label><input data-field="brand" value="${esc(d.brand||'')}"></div>
-      <div class="field"><label>型号 *</label><input data-field="model" value="${esc(d.model||'')}"></div>
-      <div class="field"><label>卡口 *</label><select data-field="mount">${MOUNTS.map(t=>`<option ${d.mount===t?'selected':''}>${t}</option>`).join('')}</select></div>
-      <div class="field row2"><div><label>焦段min(mm) *</label><input type="number" data-field="min" value="${esc(d.min||'')}"></div><div><label>焦段max(mm) *</label><input type="number" data-field="max" value="${esc(d.max||'')}"></div></div>
-      <div class="field"><label>最大光圈 *</label><input data-field="aperture" placeholder="如 1.8 或 2.8-4" value="${esc(d.aperture||'')}"></div>
-      <div class="field row2"><div><label>参考价 *</label><input type="number" data-field="priceRef" value="${esc(d.priceRef||'')}"></div><div><label>入手价 *</label><input type="number" data-field="priceOwn" value="${esc(d.priceOwn||'')}"></div></div>
-    `}
+  <div class="field"><label>品牌 *</label><input data-field="brand" value="${esc(d.brand||'')}"></div>
+  <div class="field"><label>型号 *</label><input data-field="model" value="${esc(d.model||'')}"></div>
+  <div class="field"><label>画幅 *</label><select data-field="sensor">${SENSORS.map(t=>`<option ${d.sensor===t?'selected':''}>${t}</option>`).join('')}</select></div>
+  <div class="field"><label>卡口 *</label><select data-field="mount">${MOUNTS.map(t=>`<option ${d.mount===t?'selected':''}>${t}</option>`).join('')}</select></div>
+  <div class="field row2"><div><label>像素(万)</label><input type="number" data-field="mp" value="${esc(d.mp||'')}"></div><div><label>发布年份</label><input type="number" data-field="year" value="${esc(d.year||'')}"></div></div>
+  <div class="field row2"><div><label>参考价</label><input type="number" data-field="priceRef" value="${esc(d.priceRef||'')}"></div><div><label>入手价</label><input type="number" data-field="priceOwn" value="${esc(d.priceOwn||'')}"></div></div>
+`:`
+  <div class="field"><label>类型</label><select data-field="lensType"><option value="prime" ${d.lensType==='prime'?'selected':''}>定焦</option><option value="zoom" ${d.lensType==='zoom'?'selected':''}>变焦</option></select></div>
+  <div class="field"><label>品牌 *</label><input data-field="brand" value="${esc(d.brand||'')}"></div>
+  <div class="field"><label>型号 *</label><input data-field="model" value="${esc(d.model||'')}"></div>
+  <div class="field"><label>卡口 *</label><select data-field="mount">${MOUNTS.map(t=>`<option ${d.mount===t?'selected':''}>${t}</option>`).join('')}</select></div>
+  <div class="field row2"><div><label>焦段min(mm) *</label><input type="number" data-field="min" value="${esc(d.min||'')}"></div><div><label>焦段max(mm) *</label><input type="number" data-field="max" value="${esc(d.max||'')}"></div></div>
+  <div class="field"><label>最大光圈 *</label><input data-field="aperture" placeholder="如 1.8 或 2.8-4" value="${esc(d.aperture||'')}"></div>
+  <div class="field row2"><div><label>参考价</label><input type="number" data-field="priceRef" value="${esc(d.priceRef||'')}"></div><div><label>入手价</label><input type="number" data-field="priceOwn" value="${esc(d.priceOwn||'')}"></div></div>
+`}
+    <div class="field row2">
+      <div><label>想买日期（选填）</label><input type="date" data-field="wantDate" value="${esc(d.wantDate||'')}"></div>
+      <div><label>喜欢日期（选填）</label><input type="date" data-field="likeDate" value="${esc(d.likeDate||'')}"></div>
+    </div>
+    <div class="field row2">
+      <div><label>开始使用日期（选填）</label><input type="date" data-field="useDate" value="${esc(d.useDate||'')}"></div>
+      <div><label>归属</label><select data-field="ownership">
+        <option value="mine" ${d.ownership==='mine'?'selected':''}>我的设备</option>
+        <option value="want" ${d.ownership==='want'?'selected':''}>想买</option>
+        <option value="like" ${d.ownership==='like'?'selected':''}>单纯喜欢</option>
+        <option value="other" ${d.ownership==='other'?'selected':''}>其他</option>
+      </select></div>
+    </div>
+    <label class="check-row"><input type="checkbox" id="countInTotal" ${d.countInTotal!==false?'checked':''}> 计入总入手价</label>
     <div class="photos">
       <label class="ph-add">+ 添加照片（最多6张）<input type="file" accept="image/*" multiple data-act="photo" hidden></label>
       <div class="ph-list" id="phList">${state._photos.map((p,idx)=>`<div class="ph"><img src="${p}"><button data-delphoto="${idx}">×</button></div>`).join('')}</div>
     </div>
     <div class="field"><label>标签</label><div class="tagpick">${TAGS.map(t=>`<button class="tg ${(d.tags||[]).includes(t)?'on':''}" data-tag="${t}">${t}</button>`).join('')}</div></div>
     <div class="field"><label>备注</label><textarea data-field="note" rows="2">${esc(d.note||'')}</textarea></div>
+    </div>
   </div>`;
-  }
-  function renderSettings(){
+}
+function renderSettings(){
   $('#app').innerHTML=`
   <header class="top"><button data-act="back">←</button><div class="brand">设置与备份</div></header>
   <div class="settings">
@@ -310,12 +371,9 @@ function cardHTML(i){
     <p class="hint">数据保存在本机浏览器。换手机、清缓存、卸载浏览器都会丢数据，请定期导出备份。</p>
   </div>`;
 }
-
-function drawPriceChart(canvas, history){
-  const ctx=canvas.getContext('2d');
-  const dpr=window.devicePixelRatio||1;
-  const rect=canvas.getBoundingClientRect();
-  if(rect.width===0||rect.height===0)return;
+  function drawPriceChart(canvas, history){
+  const ctx=canvas.getContext('2d'), dpr=window.devicePixelRatio||1;
+  const rect=canvas.getBoundingClientRect(); if(rect.width===0||rect.height===0)return;
   canvas.width=rect.width*dpr; canvas.height=rect.height*dpr;
   ctx.scale(dpr,dpr);
   const W=rect.width, H=rect.height;
@@ -325,33 +383,26 @@ function drawPriceChart(canvas, history){
     ctx.fillText('暂无价格记录，点下方按钮开始追踪', W/2, H/2);
     return;
   }
-    const data=[...history].sort((a,b)=>a.date.localeCompare(b.date));
-  const pad={l:46,r:14,t:14,b:24};
-  const cw=W-pad.l-pad.r, ch=H-pad.t-pad.b;
+  const data=[...history].sort((a,b)=>a.date.localeCompare(b.date));
+  const pad={l:46,r:14,t:14,b:24}, cw=W-pad.l-pad.r, ch=H-pad.t-pad.b;
   const prices=data.map(d=>d.price);
   let min=Math.min(...prices), max=Math.max(...prices);
   if(min===max){ const off=min*0.05||100; min-=off; max+=off; }
-  const range=max-min;
-  min-=range*0.15; max+=range*0.15;
-  ctx.strokeStyle='#2e3240'; ctx.lineWidth=1;
-  ctx.font='10px sans-serif'; ctx.fillStyle='#8b90a0';
+  const range=max-min; min-=range*0.15; max+=range*0.15;
+  ctx.strokeStyle='#2e3240'; ctx.lineWidth=1; ctx.font='10px sans-serif'; ctx.fillStyle='#8b90a0';
   ctx.textAlign='right'; ctx.textBaseline='middle';
   for(let i=0;i<=3;i++){
-    const y=pad.t+ch*i/3;
-    const v=max-(max-min)*i/3;
+    const y=pad.t+ch*i/3, v=max-(max-min)*i/3;
     ctx.beginPath(); ctx.moveTo(pad.l,y); ctx.lineTo(W-pad.r,y); ctx.stroke();
     ctx.fillText(fmtShort(Math.round(v)), pad.l-6, y);
   }
-  const xOf=idx=>data.length===1?pad.l+cw/2:pad.l+cw*idx/(data.length-1);
+      const xOf=idx=>data.length===1?pad.l+cw/2:pad.l+cw*idx/(data.length-1);
   const yOf=v=>pad.t+ch*(max-v)/(max-min);
   const grad=ctx.createLinearGradient(0,pad.t,0,H-pad.b);
-  grad.addColorStop(0,'rgba(255,138,61,.25)');
-  grad.addColorStop(1,'rgba(255,138,61,0)');
+  grad.addColorStop(0,'rgba(255,138,61,.25)'); grad.addColorStop(1,'rgba(255,138,61,0)');
   ctx.beginPath();
   data.forEach((d,idx)=>{ const x=xOf(idx), y=yOf(d.price); idx===0?ctx.moveTo(x,y):ctx.lineTo(x,y); });
-  ctx.lineTo(xOf(data.length-1), H-pad.b);
-  ctx.lineTo(xOf(0), H-pad.b);
-  ctx.closePath();
+  ctx.lineTo(xOf(data.length-1), H-pad.b); ctx.lineTo(xOf(0), H-pad.b); ctx.closePath();
   ctx.fillStyle=grad; ctx.fill();
   ctx.strokeStyle='#ff8a3d'; ctx.lineWidth=2; ctx.lineJoin='round';
   ctx.beginPath();
@@ -365,13 +416,9 @@ function drawPriceChart(canvas, history){
   });
   ctx.fillStyle='#8b90a0'; ctx.textAlign='center'; ctx.textBaseline='top';
   const step=Math.max(1,Math.ceil(data.length/4));
-  data.forEach((d,idx)=>{
-    if(idx%step===0||idx===data.length-1){
-      ctx.fillText(d.date.slice(5), xOf(idx), H-pad.b+6);
-    }
-  });
-      }
-  function compressImage(file,maxSide=1400,quality=0.78){
+  data.forEach((d,idx)=>{ if(idx%step===0||idx===data.length-1)ctx.fillText(d.date.slice(5), xOf(idx), H-pad.b+6); });
+}
+function compressImage(file,maxSide=1400,quality=0.78){
   return new Promise(res=>{
     const img=new Image();
     img.onload=()=>{
@@ -384,19 +431,15 @@ function drawPriceChart(canvas, history){
     };
     img.src=URL.createObjectURL(file);
   });
-}
-
-function pushPriceHistory(hist, price){
+  }
+  function pushPriceHistory(hist, price){
   if(price===''||price==null||isNaN(price))return hist;
-  const p=+price;
-  const today=dateStr();
-  const arr=[...(hist||[])];
-  const idx=arr.findIndex(h=>h.date===today);
-  const entry={date:today, price:p};
+  const p=+price, today=dateStr(), arr=[...(hist||[])];
+  const idx=arr.findIndex(h=>h.date===today), entry={date:today, price:p};
   if(idx>=0)arr[idx]=entry; else arr.push(entry);
   return arr;
 }
-  async function saveForm(){
+async function saveForm(){
   const e=state.editId?items.find(x=>x.id===state.editId):null;
   const kind=e?e.kind:(state.formKind||'camera');
   const data={kind};
@@ -405,6 +448,8 @@ function pushPriceHistory(hist, price){
     if(el.type==='number'&&v!=='')v=+v;
     data[el.dataset.field]=v;
   });
+  const cb=document.querySelector('#countInTotal');
+  data.countInTotal=cb?cb.checked:true;
   if(!data.brand||!data.model){alert('品牌和型号必填');return}
   data.tags=[...document.querySelectorAll('.tg.on')].map(b=>b.dataset.tag);
   data.photos=state._photos;
@@ -413,36 +458,32 @@ function pushPriceHistory(hist, price){
   data.createdAt=e?e.createdAt:Date.now();
   data.updatedAt=Date.now();
   let hist=e?[...(e.priceHistory||[])]:[];
-  if(e){
-    if(data.priceRef!==''&&+data.priceRef!==+e.priceRef){
-      hist=pushPriceHistory(hist, data.priceRef);
-    }
-  }else{
-    if(data.priceRef!=='')hist=pushPriceHistory(hist, data.priceRef);
-  }
+  if(e){if(data.priceRef!==''&&+data.priceRef!==+e.priceRef)hist=pushPriceHistory(hist,data.priceRef)}
+  else{if(data.priceRef!=='')hist=pushPriceHistory(hist,data.priceRef)}
   data.priceHistory=hist;
   await saveItem(data);
   items=await loadAll();
-  state.editId=null;
+  state.editId=null; state._draft={camera:null,lens:null};
   if(e){state.view='detail';state.detailId=data.id}else{state.view='list'}
   render();
 }
-
 function updatePhotoList(){
   const el=$('#phList'); if(!el)return;
   el.innerHTML=state._photos.map((p,idx)=>`<div class="ph"><img src="${p}"><button data-delphoto="${idx}">×</button></div>`).join('');
-    }
+  }
   function exportJson(){
   const blob=new Blob([JSON.stringify(items,null,2)],{type:'application/json'});
   download(blob,`gear-backup-${dateStr()}.json`);
 }
 function exportCsv(){
-  const cols=['kind','type','brand','model','sensor','mount','mp','min','max','aperture','priceRef','priceOwn','year','tags','note'];
-  const head=['分类','类型','品牌','型号','画幅','卡口','像素','焦段min','焦段max','光圈','参考价','入手价','年份','标签','备注'];
+  const cols=['kind','ownership','countInTotal','type','brand','model','sensor','mount','mp','min','max','aperture','priceRef','priceOwn','wantDate','likeDate','useDate','year','tags','note'];
+  const head=['分类','归属','计入总价','类型','品牌','型号','画幅','卡口','像素','焦段min','焦段max','光圈','参考价','入手价','想买日期','喜欢日期','开始使用','年份','标签','备注'];
   const rows=items.map(i=>cols.map(c=>{
     let v=i[c];
     if(c==='tags')v=(i.tags||[]).join(';');
     if(c==='kind')v=i.kind==='camera'?'相机':'镜头';
+    if(c==='ownership')v={mine:'我的设备',want:'想买',like:'单纯喜欢',other:'其他'}[i.ownership||'mine'];
+    if(c==='countInTotal')v=i.countInTotal===false?'否':'是';
     return '"'+String(v??'').replace(/"/g,'""')+'"';
   }).join(','));
   download(new Blob(['\ufeff'+head.join(',')+'\n'+rows.join('\n')],{type:'text/csv'}),`gear-${dateStr()}.csv`);
@@ -450,14 +491,14 @@ function exportCsv(){
 function download(blob,name){
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();
   setTimeout(()=>URL.revokeObjectURL(a.href),1000);
-  }
+}
   document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-act],[data-kind],[data-fav],[data-formkind],[data-tag],[data-delphoto],[data-dot]');
+  const t=e.target.closest('[data-act],[data-kind],[data-fav],[data-mine],[data-formkind],[data-tag],[data-delphoto],[data-dot]');
   if(!t)return;
   if(t.dataset.act){
     const a=t.dataset.act;
     if(a==='settings'){state.view='settings';render();return}
-    if(a==='add'){state.view='form';state.editId=null;state.formKind='camera';render();return}
+    if(a==='add'){state.view='form';state.editId=null;state.formKind='camera';state._draft={camera:null,lens:null};render();return}
     if(a==='open'){state.view='detail';state.detailId=t.dataset.id;render();return}
     if(a==='back'){
       if(state.view==='detail')state.view='list';
@@ -469,7 +510,7 @@ function download(blob,name){
     if(a==='save'){saveForm();return}
     if(a==='del'){if(confirm('确定删除这条记录？')){delItem(state.detailId).then(async()=>{items=await loadAll();state.view='list';render()})}return}
     if(a==='fav'){const i=items.find(x=>x.id===state.detailId);i.favorite=!i.favorite;saveItem(i).then(async()=>{items=await loadAll();render()});return}
-    if(a==='clear'){state.filter={kind:state.filter.kind,brand:'',mount:'',sensor:'',range:'',priceMin:'',priceMax:'',fav:false};renderList();return}
+    if(a==='clear'){state.filter={kind:state.filter.kind,brand:'',mount:'',sensor:'',range:'',priceMin:'',priceMax:'',fav:false,mine:false};renderList();return}
     if(a==='exportJson'){exportJson();return}
     if(a==='exportCsv'){exportCsv();return}
     if(a==='import'){$('#importFile').click();return}
@@ -485,12 +526,16 @@ function download(blob,name){
       saveItem(i).then(async()=>{items=await loadAll();render()});
       return;
     }
-      }
-      if(t.dataset.kind){state.filter.kind=t.dataset.kind;renderList();return}
+  }
+  if(t.dataset.kind){state.filter.kind=t.dataset.kind;renderList();return}
   if(t.dataset.fav){state.filter.fav=!state.filter.fav;renderList();return}
-  if(t.dataset.formkind){state.formKind=t.dataset.formkind;renderForm();return}
-  if(t.dataset.tag){t.classList.toggle('on');return}
-  if(t.dataset.delphoto!==undefined){state._photos.splice(+t.dataset.delphoto,1);updatePhotoList();return}
+  if(t.dataset.mine){state.filter.mine=!state.filter.mine;renderList();return}
+  if(t.dataset.formkind){
+    if(state.editId)return;
+    collectDraft(); state.formKind=t.dataset.formkind; renderForm(); return;
+  }
+  if(t.dataset.tag){t.classList.toggle('on');if(state.view==='form'&&!state.editId)collectDraft();return}
+  if(t.dataset.delphoto!==undefined){state._photos.splice(+t.dataset.delphoto,1);updatePhotoList();if(state.view==='form'&&!state.editId)collectDraft();return}
   if(t.dataset.dot!==undefined){
     const c=$('#carousel'); if(!c)return;
     const idx=+t.dataset.dot;
@@ -498,11 +543,10 @@ function download(blob,name){
     return;
   }
 });
-
-document.addEventListener('input',e=>{
+  document.addEventListener('input',e=>{
   if(e.target.id==='q'){state.q=e.target.value;updateList();return}
+  if(state.view==='form'&&!state.editId)collectDraft();
 });
-
 document.addEventListener('scroll',e=>{
   if(e.target.id==='carousel'){
     const c=e.target;
@@ -510,7 +554,7 @@ document.addEventListener('scroll',e=>{
     document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('on',i===idx));
   }
 },true);
-  document.addEventListener('change',async e=>{
+document.addEventListener('change',async e=>{
   if(e.target.dataset.f){state.filter[e.target.dataset.f]=e.target.value;renderList();return}
   if(e.target.dataset.act==='photo'){
     const files=[...e.target.files];
@@ -520,6 +564,7 @@ document.addEventListener('scroll',e=>{
     }
     updatePhotoList();
     e.target.value='';
+    if(state.view==='form'&&!state.editId)collectDraft();
     return;
   }
   if(e.target.id==='importFile'){
@@ -534,8 +579,8 @@ document.addEventListener('scroll',e=>{
     }catch{ alert('文件格式不正确') }
     return;
   }
+  if(state.view==='form'&&!state.editId)collectDraft();
 });
-
 window.addEventListener('resize',()=>{
   if(state.view==='detail'){
     const c=$('#priceChart');
@@ -543,7 +588,6 @@ window.addEventListener('resize',()=>{
     if(c&&i)drawPriceChart(c,i.priceHistory||[]);
   }
 });
-
 (async function(){
   try{
     await openDB();
