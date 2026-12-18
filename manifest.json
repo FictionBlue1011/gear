@@ -1,0 +1,11 @@
+{
+  "name": "器材库 - 相机镜头统计",
+  "short_name": "器材库",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#12141a",
+  "theme_color": "#12141a",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
